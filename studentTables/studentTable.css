@@ -1,0 +1,201 @@
+/* GLOBAL */
+body {
+  font-family: "Inter", "Segoe UI", sans-serif;
+  background: linear-gradient(120deg, #4e54c8, #8f94fb);
+  min-height: 100vh;
+  margin: 0;
+  padding: 40px;
+}
+
+/* MAIN CONTAINER */
+.container {
+  width: 900px;
+  margin: auto;
+  padding: 35px;
+  background: white;
+  border-radius: 14px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+  transition: 0.3s;
+}
+
+.container:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 25px 50px rgba(0, 0, 0, 0.2);
+}
+
+/* HEADER */
+.container h2 {
+  text-align: center;
+  margin-bottom: 30px;
+  font-size: 32px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  background: linear-gradient(90deg, #4e54c8, #8f94fb);
+  -webkit-background-clip: text;
+  color: transparent;
+}
+
+/* LABEL */
+.container label {
+  font-size: 14px;
+  font-weight: 600;
+  color: #444;
+}
+
+/* INPUT */
+.container input {
+  width: 100%;
+  padding: 12px;
+  margin-top: 6px;
+  margin-bottom: 16px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+  font-size: 14px;
+  transition: all 0.25s ease;
+}
+
+.container input:focus {
+  border-color: #6c63ff;
+  box-shadow: 0 0 8px rgba(108, 99, 255, 0.3);
+  outline: none;
+}
+
+/* BUTTON ROW */
+.btn {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 20px;
+  gap: 20px;
+}
+
+/* SAVE BUTTON */
+.save-btn {
+  padding: 10px 24px;
+  border: none;
+  background: linear-gradient(135deg, #00c6ff, #0072ff);
+  color: white;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.25s;
+}
+
+.save-btn:hover {
+  transform: scale(1.05);
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.2);
+}
+
+/* BACK BUTTON */
+.back-btn {
+  padding: 10px 24px;
+  background: linear-gradient(135deg, #636363, #a2ab58);
+  color: white;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: 0.25s;
+}
+
+.back-btn:hover {
+  transform: scale(1.05);
+}
+
+/* ADD STUDENT BUTTON */
+.addingStudent {
+  padding: 10px 26px;
+  background: linear-gradient(135deg, #ff7e5f, #feb47b);
+  color: white;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: 0.2s;
+}
+
+.addingStudent:hover {
+  transform: scale(1.05);
+}
+
+/* TABLE */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 40px;
+  background: white;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.12);
+}
+
+/* TABLE HEADER */
+thead {
+  background: linear-gradient(120deg, #4e54c8, #8f94fb);
+  color: white;
+}
+
+th {
+  padding: 18px;
+  font-size: 18px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+/* TABLE DATA */
+td {
+  padding: 16px;
+  border-bottom: 1px solid #eee;
+  font-size: 15px;
+}
+
+/* FULL ROW HOVER */
+tbody tr {
+  transition: 0.25s;
+  cursor: pointer;
+}
+
+tbody tr:hover {
+  background: #eef1ff;
+  transform: scale(1.01);
+}
+
+/* NAME STYLE */
+.name {
+  font-weight: 600;
+  font-size: 16px;
+}
+
+/* EMAIL STYLE */
+.email {
+  color: #666;
+  font-size: 14px;
+}
+
+/* EDIT BUTTON */
+.edit-btn {
+  padding: 8px 16px;
+  border: none;
+  border-radius: 6px;
+  background: linear-gradient(135deg, #36d1dc, #5b86e5);
+  color: white;
+  cursor: pointer;
+  transition: 0.2s;
+  margin: 10px;
+}
+
+.edit-btn:hover {
+  transform: scale(1.05);
+}
+
+/* DELETE BUTTON */
+.delete-btn {
+  padding: 8px 16px;
+  border: none;
+  border-radius: 6px;
+  background: linear-gradient(135deg, #ff416c, #ff4b2b);
+  color: white;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.delete-btn:hover {
+  transform: scale(1.05);
+}
